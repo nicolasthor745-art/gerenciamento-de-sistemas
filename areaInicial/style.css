@@ -1,0 +1,166 @@
+ body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .top {
+      height: 25vh; 
+      padding: 0;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    .top img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; 
+      border-radius: 0;
+      display: block;
+    }
+
+    .separator {
+      width: 100%;
+      height: 0.5%;
+      background-color:  #007BFF;
+    }
+
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bloco {
+    border: 2px solid;
+    padding: 30px 20px;
+    color: aliceblue;
+    border-radius: 10px;
+}
+
+.bloc{
+    background-color: #007BFF;
+    padding: 30px 20px;
+    border-radius: 10px;
+}
+.input{
+    border: none;
+    padding: 10px 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px #999;
+    transition: 0.2s;
+    
+}
+.input:hover{
+    font-size: 15px;
+    background-color: #dcfdfd;
+}
+
+
+.buttonTask{
+    padding: 10px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 7px #0c8861;
+    transition: 0.2s;
+}
+.buttonTask:hover{
+    background-color: #804aff;
+
+}
+.buttonTask:active{
+    box-shadow: 0 2px #0c8861;
+    transform: translateY(4px);
+}
+.tasks{
+   background-color: #007BFF;
+    margin-top: 5%;
+    padding: 40px 20px;
+    border-radius: 10px;
+
+}
+.task{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 5px #0c8861;
+}
+.task span {
+    flex-grow: 1;
+}
+.task button{
+    width: 32px;
+    height: 32px;
+    margin-left: 30px;
+    background-color: #dcfdfd;
+    background-image: url('lata.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 0px;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    transition: 0.4s;
+}
+.task button:hover{
+    background-color: rgb(129, 129, 129);
+}
+.task button:active{
+    box-shadow: 0 2px #0c8861;
+    transform: translateY(4px);
+}
+
+.task button:first-of-type {
+    background-image: url('editar.png'); 
+}
+
+.task button:last-of-type {
+    background-image: url('lata.png');
+
+}
+.buttonLimpa{
+     padding: 10px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 7px #0c8861;
+    transition: 0.2s;
+}
+.buttonLimpa:hover{
+    background-color: #804aff;
+}
+.buttonLimpa:active{
+    box-shadow: 0 2px #0c8861;
+    transform: translateY(4px);
+}
+.task.done span {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.6;
+}
